@@ -1,0 +1,8 @@
+componentName: OrivelleOS Installer
+shortName: Orivelle
+version: 0.1.0
+productUrl: https://github.com/OrivelleOS/installer
+supportUrl: https://github.com/OrivelleOS/installer/issues
+knownIssuesUrl: https://github.com/OrivelleOS/installer/issues
+welcomeStyleCalamares: true
+
